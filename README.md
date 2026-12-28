@@ -28,7 +28,11 @@ To formulate a C program to convert a decimal number into its binary equivalent 
 ### Step 8: 
    Stop
 # Program:
+<img width="1917" height="907" alt="Screenshot 2026-12-20 160609" src="https://github.com/user-attachments/assets/100b91d2-59a9-4fc3-8939-194e52bfe21d" />
+
 # Output:
+<img width="1917" height="907" alt="Screenshot 2026-12-20 160609" src="https://github.com/user-attachments/assets/26034a85-d5dc-4c33-96b0-fde7705bc4b7" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -67,7 +71,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 9: 
   Stop
 # Program:
+<img width="1913" height="911" alt="Screenshot 2026-12-20 160824" src="https://github.com/user-attachments/assets/187e6a5f-5e58-491e-bc82-6e7510ee5a3f" />
+
 # Output:
+<img width="1913" height="911" alt="Screenshot 2026-12-20 160824" src="https://github.com/user-attachments/assets/96b9c4d2-832d-4c60-8d1f-8301833cc3a2" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -101,7 +109,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10: 
   Stop
 # Program:
+<img width="1917" height="910" alt="Screenshot 2026-12-20 161032" src="https://github.com/user-attachments/assets/74c285e3-50e5-4b25-b1a3-43bf0d8b5d8e" />
+
 # Output:
+<img width="1917" height="910" alt="Screenshot 2026-12-20 161032" src="https://github.com/user-attachments/assets/59e03f3c-ab27-4724-a1d4-bc4eac1acedb" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -135,7 +147,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:
   Stop
 # Program:
+<img width="1917" height="917" alt="Screenshot 2026-12-20 161317" src="https://github.com/user-attachments/assets/b9d60add-5960-46df-9ecf-c53ef6e48637" />
+
 # Output:
+<img width="1917" height="917" alt="Screenshot 2026-12-20 161317" src="https://github.com/user-attachments/assets/089d1cc1-a3f7-4be0-8002-a5687e8a976a" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -169,7 +185,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8: 
   Stop
 # Program:
+<img width="1917" height="898" alt="Screenshot 2026-12-20 161452" src="https://github.com/user-attachments/assets/656f1806-2e51-4bca-8379-3687896ef626" />
+
 # Output:
+<img width="1917" height="898" alt="Screenshot 2026-12-20 161452" src="https://github.com/user-attachments/assets/1a1e5041-d318-4964-af8d-a07e0b64baef" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
